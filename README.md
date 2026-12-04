@@ -32,15 +32,15 @@ I'm currently at the beginning of my software development journey, learning prog
 
 ### Programming Languages
 
-<p> \<img src="[https://skillicons.dev/icons?i=python,java,c](https://skillicons.dev/icons?i=python,java,c)" /> \</p>
+<p> <img src="[https://skillicons.dev/icons?i=python,java,c](https://skillicons.dev/icons?i=python,java,c)" /> </p>
 
 ### Web Development
 
-<p> \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> \</p>
+<p> <img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> </p>
 
 ### Tools & Platforms
 
-<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" /> \</p>
+<p> <img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" /> </p>
 
 *Currently learning and developing my skills in these technologies.*
 
@@ -96,7 +96,7 @@ I believe every expert developer started as a beginner. My journey is just getti
 
 <div align="center">
 
-<a href="[https://github.com/Stephensaju00007](https://github.com/Stephensaju00007)"> \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)"/> \</a>
+<a href="[https://github.com/Stephensaju00007](https://github.com/Stephensaju00007)"> <img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)"/> </a>
 
 <br/>
 
